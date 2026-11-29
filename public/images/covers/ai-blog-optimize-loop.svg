@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <defs>
+    <!-- 背景渐变 -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44403C" />
+      <stop offset="100%" stop-color="#1C1917" />
+    </linearGradient>
+    
+    <!-- 左侧强调线渐变 -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    
+    <!-- 底部色条渐变 -->
+    <linearGradient id="bottomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- 背景层 -->
+  <rect width="660" height="300" fill="url(#bgGrad)" />
+
+  <!-- 散点纹理层 (opacity 0.06) -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="45" cy="23" r="2.5" />
+    <circle cx="120" cy="67" r="1.8" />
+    <circle cx="230" cy="34" r="3.2" />
+    <circle cx="345" cy="89" r="2.1" />
+    <circle cx="460" cy="56" r="1.5" />
+    <circle cx="580" cy="78" r="2.8" />
+    <circle cx="630" cy="34" r="2.0" />
+    <circle cx="88" cy="145" r="3.5" />
+    <circle cx="190" cy="178" r="1.9" />
+    <circle cx="320" cy="134" r="2.4" />
+    <circle cx="430" cy="167" r="3.0" />
+    <circle cx="550" cy="145" r="1.7" />
+    <circle cx="620" cy="189" r="2.6" />
+    <circle cx="75" cy="245" r="2.2" />
+    <circle cx="155" cy="278" r="3.1" />
+    <circle cx="285" cy="234" r="1.6" />
+    <circle cx="390" cy="289" r="2.8" />
+    <circle cx="510" cy="254" r="2.3" />
+    <circle cx="605" cy="278" r="1.9" />
+    <circle cx="340" cy="12" r="2.0" />
+    <circle cx="520" cy="23" r="1.5" />
+    <circle cx="25" cy="110" r="2.7" />
+    <circle cx="655" cy="110" r="2.1" />
+    <circle cx="410" cy="210" r="1.8" />
+    <circle cx="220" cy="260" r="3.3" />
+    <circle cx="140" cy="190" r="2.5" />
+    <circle cx="600" cy="155" r="1.4" />
+    <circle cx="360" cy="45" r="2.9" />
+    <circle cx="470" cy="280" r="1.7" />
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="30" width="5" height="240" fill="url(#accentGrad)" rx="2" />
+
+  <!-- 文字层 -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <!-- 标题 -->
+    <text x="70" y="80" font-size="22" font-weight="bold" fill="#FAFAF9">
+      <tspan x="70" dy="0">AI 优化博客的提示词，</tspan>
+      <tspan x="70" dy="28">最值钱的是「变差就回滚」</tspan>
+      <tspan x="70" dy="28">那句</tspan>
+    </text>
+
+    <!-- 副标题 -->
+    <text x="70" y="175" font-size="13" fill="#A8A29E">
+      AI 优化博客的提示词，大多数人只抄了「优化速度」那半句。
+    </text>
+
+    <!-- 标签胶囊 -->
+    <!-- 标签 1 -->
+    <rect x="70" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4" />
+    <text x="113" y="256" font-size="12" fill="#D6D3D1" text-anchor="middle">提示词</text>
+    
+    <!-- 标签 2 -->
+    <rect x="168" y="240" width="96" height="24" rx="12" fill="#57534E" opacity="0.4" />
+    <text x="216" y="256" font-size="12" fill="#D6D3D1" text-anchor="middle">回滚机制</text>
+    
+    <!-- 标签 3 -->
+    <rect x="276" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4" />
+    <text x="319" y="256" font-size="12" fill="#D6D3D1" text-anchor="middle">上手指南</text>
+  </g>
+
+  <!-- 装饰元素（右下角，x >= 480, y >= 180） -->
+  <g opacity="0.2">
+    <!-- 回滚/循环箭头图标 -->
+    <path d="M 520 200 A 28 28 0 1 1 520 256" fill="none" stroke="#EA580C" stroke-width="4" stroke-linecap="round" />
+    <polygon points="520,200 510,210 530,210" fill="#EA580C" />
+    
+    <!-- 代码括号图标 -->
+    <path d="M 580 210 L 570 230 L 580 250" fill="none" stroke="#A8A29E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 610 210 L 620 230 L 610 250" fill="none" stroke="#A8A29E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#bottomGrad)" />
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+    <marker id="arw" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#94A3B8" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="36" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1E293B">承诺的不是结果，而是「可验证 + 可回滚」</text>
+
+  
+  <rect x="40" y="62" width="250" height="78" rx="10" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5" filter="url(#sh)" />
+  <text x="58" y="90" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#2563EB">① 先给出可验证的指标</text>
+  <text x="58" y="112" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">例：LCP ≤ 2.5s</text>
+  <text x="58" y="129" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">而不是「感觉快了」</text>
+
+  
+  <path d="M292,101 H360" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#arw)" />
+
+  
+  <rect x="370" y="62" width="250" height="78" rx="10" fill="#FFFFFF" stroke="#F3E8FF" stroke-width="1.5" filter="url(#sh)" />
+  <text x="388" y="90" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#9333EA">② AI 通宵改 + 自动测</text>
+  <text x="388" y="112" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">每一轮都跑同一个指标</text>
+  <text x="388" y="129" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">循环由结构保证，不靠信心</text>
+
+  
+  <path d="M495,142 V180" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#arw)" />
+
+  
+  <rect x="370" y="188" width="250" height="78" rx="10" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1.5" filter="url(#sh)" />
+  <text x="388" y="216" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#D97706">③ 前后数字对比</text>
+  <text x="388" y="238" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">唯一的判断依据</text>
+  <text x="388" y="255" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">数字要自己跑出来</text>
+
+  
+  <path d="M495,268 V288 H175 V302" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#arw)" />
+  <path d="M495,268 V288 H485 V302" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#arw)" />
+
+  
+  <rect x="40" y="308" width="270" height="70" rx="10" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="1.5" filter="url(#sh)" />
+  <rect x="40" y="308" width="6" height="70" rx="3" fill="#16A34A" />
+  <text x="60" y="336" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#16A34A">达标 → 保留改动</text>
+  <text x="60" y="357" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">结果可验证，才敢上线</text>
+
+  
+  <rect x="350" y="308" width="270" height="70" rx="10" fill="#FFFFFF" stroke="#FFEDD5" stroke-width="1.5" filter="url(#sh)" />
+  <rect x="350" y="308" width="6" height="70" rx="3" fill="#EA580C" />
+  <text x="370" y="336" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#EA580C">变差 → 自动回滚</text>
+  <text x="370" y="357" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">改坏了，它自己退回去</text>
+</svg>
