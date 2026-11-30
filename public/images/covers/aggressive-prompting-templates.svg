@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bottomGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="660" height="300" fill="url(#bgGrad)"/>
+
+  <!-- 散点纹理 -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="30" cy="45" r="2"/>
+    <circle cx="95" cy="120" r="1.5"/>
+    <circle cx="160" cy="30" r="2.5"/>
+    <circle cx="220" cy="200" r="1.8"/>
+    <circle cx="310" cy="70" r="2"/>
+    <circle cx="380" cy="150" r="1.6"/>
+    <circle cx="450" cy="40" r="2.2"/>
+    <circle cx="520" cy="110" r="1.4"/>
+    <circle cx="590" cy="60" r="2"/>
+    <circle cx="630" cy="180" r="1.8"/>
+    <circle cx="80" cy="250" r="2"/>
+    <circle cx="280" cy="260" r="1.5"/>
+    <circle cx="410" cy="235" r="2"/>
+    <circle cx="550" cy="265" r="1.7"/>
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="40" width="5" height="220" rx="2.5" fill="url(#accentGrad)"/>
+
+  <!-- 标题 -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700" font-size="22" fill="#FAFAF9">
+    <text x="70" y="92">
+      <tspan x="70" dy="0">提示词太客气出不了好代码：</tspan>
+      <tspan x="70" dy="28">4 个反直觉模板</tspan>
+    </text>
+  </g>
+
+  <!-- 副标题 -->
+  <text x="70" y="160" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#A8A29E">
+    别求“优化一下”，要让 AI 快 100 倍、删一半代码
+  </text>
+
+  <!-- 标签胶囊 -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#D6D3D1">
+    <rect x="70" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="86" y="256">提示词工程</text>
+
+    <rect x="166" y="240" width="80" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="182" y="256">代码审查</text>
+
+    <rect x="256" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="272" y="256">反直觉模板</text>
+  </g>
+
+  <!-- 右下角装饰：代码括号 + 箭头 -->
+  <g opacity="0.22" strike-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M 555 195 L 530 215 L 555 235" stroke="#EA580C" stroke-width="4"/>
+    <path d="M 585 195 L 610 215 L 585 235" stroke="#EA580C" stroke-width="4"/>
+    <line x1="595" y1="188" x2="545" y2="242" stroke="#F59E0B" stroke-width="3"/>
+  </g>
+  <g opacity="0.18" fill="none" stroke="#A8A29E" stroke-width="2.5" stroke-linecap="round">
+    <rect x="620" y="185" width="28" height="22" rx="4"/>
+    <line x1="626" y1="193" x2="642" y2="193"/>
+    <line x1="626" y1="199" x2="638" y2="199"/>
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#bottomGrad)"/>
+</svg>
