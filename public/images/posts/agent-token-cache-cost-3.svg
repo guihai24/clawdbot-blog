@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+<rect width="660" height="400" rx="12" fill="#FAFAFA" />
+<text x="330" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1E293B">三条配置 · 投入产出比排序</text>
+
+<g>
+<rect x="30" y="62" width="600" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+<rect x="30" y="62" width="8" height="92" rx="4" fill="#2563EB" />
+<circle cx="68" cy="92" r="14" fill="#2563EB" />
+<text x="68" y="98" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+<text x="94" y="90" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#1E293B">前缀钉死 + 会话 id 粘性路由</text>
+<text x="94" y="114" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475569">静态内容前置、动态信息移到末尾；session_id 绑定同一提供商</text>
+<text x="94" y="136" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#2563EB">收益最高 · 改动 &lt; 20 行</text>
+</g>
+
+<g>
+<rect x="30" y="166" width="600" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+<rect x="30" y="166" width="8" height="92" rx="4" fill="#16A34A" />
+<circle cx="68" cy="196" r="14" fill="#16A34A" />
+<text x="68" y="202" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+<text x="94" y="194" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#1E293B">工具结果入历史时截断一次</text>
+<text x="94" y="218" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475569">保留首尾 800 字符 + 说明删除量；之后永不改动该消息</text>
+<text x="94" y="240" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#16A34A">$0.054 · 输入 token -36%</text>
+</g>
+
+<g>
+<rect x="30" y="270" width="600" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+<rect x="30" y="270" width="8" height="92" rx="4" fill="#9333EA" />
+<circle cx="68" cy="300" r="14" fill="#9333EA" />
+<text x="68" y="306" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+<text x="94" y="298" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#1E293B">分块压缩，摘要就地冻结</text>
+<text x="94" y="322" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475569">旧轮次摘要化、新摘要累积；绝不对摘要再摘要</text>
+<text x="94" y="344" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#9333EA">260K→63K · $0.068 · 85% 命中</text>
+</g>
+
+<line x1="330" y1="154" x2="330" y2="166" stroke="#CBD5E1" stroke-dasharray="3 3" />
+<line x1="330" y1="258" x2="330" y2="270" stroke="#CBD5E1" stroke-dasharray="3 3" />
+<text x="330" y="382" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">按投入产出比从高到低排列</text>
+</svg>

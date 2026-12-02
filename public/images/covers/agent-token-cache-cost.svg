@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bgGrad)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="30" cy="40" r="2"/>
+    <circle cx="120" cy="18" r="1.5"/>
+    <circle cx="210" cy="55" r="2.5"/>
+    <circle cx="330" cy="25" r="1.8"/>
+    <circle cx="420" cy="70" r="2"/>
+    <circle cx="520" cy="30" r="1.5"/>
+    <circle cx="600" cy="60" r="2.2"/>
+    <circle cx="80" cy="140" r="1.6"/>
+    <circle cx="180" cy="170" r="2"/>
+    <circle cx="290" cy="130" r="1.4"/>
+    <circle cx="400" cy="160" r="2.3"/>
+    <circle cx="500" cy="120" r="1.7"/>
+    <circle cx="620" cy="150" r="2"/>
+    <circle cx="60" cy="230" r="1.9"/>
+    <circle cx="160" cy="260" r="1.5"/>
+    <circle cx="270" cy="220" r="2.1"/>
+    <circle cx="380" cy="250" r="1.6"/>
+    <circle cx="470" cy="215" r="2"/>
+    <circle cx="560" cy="255" r="1.4"/>
+    <circle cx="640" cy="200" r="1.8"/>
+    <circle cx="100" cy="90" r="1.2"/>
+    <circle cx="350" cy="100" r="1.3"/>
+    <circle cx="590" cy="100" r="1.2"/>
+  </g>
+
+  <rect x="50" y="0" width="5" height="300" fill="url(#accentGrad)"/>
+
+  <text font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FAFAF9">
+    <tspan x="70" y="82">同一段 Agent 会话贵 7.8 倍，</tspan>
+    <tspan x="70" y="110">只差系统提示词里一行时间戳</tspan>
+  </text>
+
+  <text x="70" y="146" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">OpenRouter 回放 40 步编码 Agent：5.25M 输入，成本差 7.8 倍</text>
+
+  <rect x="70" y="240" width="88" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+  <text x="114" y="256" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">Token 缓存</text>
+
+  <rect x="170" y="240" width="88" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+  <text x="214" y="256" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">成本优化</text>
+
+  <rect x="270" y="240" width="88" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+  <text x="314" y="256" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">上手指南</text>
+
+  <g opacity="0.22" stroke="#F59E0B" fill="none" stroke-width="2" stroke-linecap="round">
+    <circle cx="560" cy="210" r="26"/>
+    <polyline points="548,210 557,219 574,200"/>
+  </g>
+
+  <g opacity="0.16" stroke="#A8A29E" fill="none" stroke-width="1.6" stroke-linecap="round">
+    <rect x="605" y="188" width="34" height="44" rx="4"/>
+    <line x1="612" y1="200" x2="632" y2="200"/>
+    <line x1="612" y1="210" x2="628" y2="210"/>
+    <line x1="612" y1="220" x2="632" y2="220"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#barGrad)"/>
+</svg>
