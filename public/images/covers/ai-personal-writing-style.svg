@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44403C"/>
+      <stop offset="1" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accentH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="120" cy="40" r="2"/>
+    <circle cx="240" cy="80" r="1.6"/>
+    <circle cx="360" cy="30" r="2.2"/>
+    <circle cx="500" cy="70" r="1.5"/>
+    <circle cx="600" cy="45" r="2"/>
+    <circle cx="80" cy="150" r="1.8"/>
+    <circle cx="200" cy="200" r="2.4"/>
+    <circle cx="320" cy="160" r="1.5"/>
+    <circle cx="430" cy="240" r="2"/>
+    <circle cx="560" cy="180" r="1.7"/>
+    <circle cx="620" cy="250" r="2.1"/>
+    <circle cx="160" cy="270" r="1.6"/>
+    <circle cx="290" cy="250" r="2"/>
+    <circle cx="390" cy="110" r="1.4"/>
+    <circle cx="620" cy="120" r="1.8"/>
+    <circle cx="40" cy="220" r="2"/>
+  </g>
+
+  <rect x="50" y="40" width="5" height="210" fill="url(#accent)"/>
+
+  <text font-family="'Noto Sans SC', 'PingFang SC', sans-serif" fill="#FAFAF9" font-weight="bold" font-size="22">
+    <tspan x="70" y="82">AI 写不出你的文风？</tspan>
+    <tspan x="70" y="110">用旧文自评五轮</tspan>
+    <tspan x="70" y="138">调出个人语气</tspan>
+  </text>
+
+  <text x="70" y="172" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="13" fill="#A8A29E">别调提示词，先造一个会打分的“像不像你”评审器</text>
+
+  <g>
+    <rect x="70" y="240" width="90" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="115" y="256" text-anchor="middle" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="12" fill="#D6D3D1">上手指南</text>
+
+    <rect x="172" y="240" width="90" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="217" y="256" text-anchor="middle" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="12" fill="#D6D3D1">文风调优</text>
+
+    <rect x="274" y="240" width="96" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="322" y="256" text-anchor="middle" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="12" fill="#D6D3D1">AI 自评闭环</text>
+  </g>
+
+  <g opacity="0.22" stroke="#F59E0B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="520" y="190" width="62" height="46" rx="6"/>
+    <path d="M532 204h26"/>
+    <path d="M532 214h38"/>
+    <path d="M532 224h20"/>
+    <path d="M556 172l-14 18h12l-6 18" stroke="#EA580C"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#accentH)"/>
+</svg>
