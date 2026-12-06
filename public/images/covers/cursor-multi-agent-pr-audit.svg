@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accentGradH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="660" height="300" fill="url(#bgGrad)"/>
+
+  <!-- 散点纹理 -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="38" cy="24" r="2.5"/>
+    <circle cx="92" cy="68" r="1.8"/>
+    <circle cx="148" cy="32" r="2.2"/>
+    <circle cx="205" cy="88" r="1.6"/>
+    <circle cx="268" cy="44" r="2.4"/>
+    <circle cx="322" cy="16" r="1.9"/>
+    <circle cx="381" cy="72" r="2.1"/>
+    <circle cx="438" cy="38" r="1.7"/>
+    <circle cx="502" cy="94" r="2.3"/>
+    <circle cx="566" cy="28" r="1.8"/>
+    <circle cx="618" cy="62" r="2.5"/>
+    <circle cx="74" cy="132" r="1.9"/>
+    <circle cx="138" cy="168" r="2.2"/>
+    <circle cx="212" cy="128" r="1.6"/>
+    <circle cx="286" cy="160" r="2.4"/>
+    <circle cx="352" cy="122" r="1.8"/>
+    <circle cx="418" cy="176" r="2.1"/>
+    <circle cx="486" cy="138" r="1.7"/>
+    <circle cx="552" cy="182" r="2.3"/>
+    <circle cx="614" cy="128" r="1.9"/>
+    <circle cx="56" cy="210" r="2"/>
+    <circle cx="124" cy="246" r="1.7"/>
+    <circle cx="196" cy="214" r="2.3"/>
+    <circle cx="262" cy="254" r="1.8"/>
+    <circle cx="336" cy="208" r="2.1"/>
+    <circle cx="404" cy="256" r="1.6"/>
+    <circle cx="472" cy="216" r="2.4"/>
+    <circle cx="544" cy="250" r="1.9"/>
+    <circle cx="608" cy="212" r="2.2"/>
+    <circle cx="30" cy="278" r="1.8"/>
+    <circle cx="176" cy="282" r="2"/>
+    <circle cx="300" cy="286" r="1.7"/>
+    <circle cx="440" cy="280" r="2.2"/>
+    <circle cx="588" cy="286" r="1.9"/>
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="34" width="4" height="232" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- 标题 -->
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-weight="700" fill="#FAFAF9" font-size="22">
+    <text x="70" y="82">Cursor 多 Agent 扫库提 PR：</text>
+    <text x="70" y="110">把技术债清单变成流水线</text>
+  </g>
+
+  <!-- 副标题 -->
+  <text x="70" y="142" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">
+    多 Agent 编排 · 按清单扫库 · 自动开修复 PR
+  </text>
+
+  <!-- 标签胶囊 -->
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12">
+    <rect x="70" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="88" y="256" fill="#D6D3D1">上手实践</text>
+
+    <rect x="168" y="240" width="96" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="186" y="256" fill="#D6D3D1">多 Agent</text>
+
+    <rect x="276" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="294" y="256" fill="#D6D3D1">技术债治理</text>
+  </g>
+
+  <!-- 右下角装饰：Agent 编排图（简笔线条） -->
+  <g opacity="0.22" fill="none" stroke="#EA580C" stroke-width="2" stroke-linecap="round">
+    <!-- 主节点 -->
+    <circle cx="576" cy="200" r="13"/>
+    <circle cx="576" cy="200" r="4" fill="#EA580C"/>
+    <!-- 三个子节点 -->
+    <circle cx="530" cy="248" r="8"/>
+    <circle cx="586" cy="262" r="8"/>
+    <circle cx="616" cy="230" r="8"/>
+    <!-- 连接线 -->
+    <line x1="566" y1="211" x2="538" y2="241"/>
+    <line x1="574" y1="213" x2="582" y2="253"/>
+    <line x1="587" y1="207" x2="610" y2="224"/>
+  </g>
+
+  <!-- 右下角装饰：PR 文档线条 -->
+  <g opacity="0.16" fill="none" stroke="#D6D3D1" stroke-width="1.8" stroke-linecap="round">
+    <rect x="604" y="180" width="30" height="38" rx="3"/>
+    <line x1="610" y1="190" x2="628" y2="190"/>
+    <line x1="610" y1="197" x2="628" y2="197"/>
+    <line x1="610" y1="204" x2="622" y2="204"/>
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#accentGradH)"/>
+</svg>
