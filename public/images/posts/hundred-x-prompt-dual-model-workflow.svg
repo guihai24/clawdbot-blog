@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#9CA3AF" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">为什么「帮我优化一下」只能得到保守答案？</text>
+
+  
+  <rect x="32" y="68" width="278" height="228" rx="10" fill="#E8EAF0" />
+  <rect x="30" y="64" width="278" height="228" rx="10" fill="#FFFFFF" />
+
+  <rect x="46" y="78" width="96" height="24" rx="12" fill="#DBEAFE" />
+  <text x="94" y="95" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#2563EB">模糊目标</text>
+
+  <text x="46" y="128" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1F2937">「帮我优化一下」</text>
+  <text x="46" y="148" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#6B7280">无边界 · 无量级 · 无方向</text>
+
+  <line x1="46" y1="162" x2="292" y2="162" stroke="#E5E7EB" stroke-width="1" />
+
+  <circle cx="50" cy="178" r="3" fill="#93C5FD" />
+  <text x="62" y="182" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">改命名</text>
+  <circle cx="50" cy="200" r="3" fill="#93C5FD" />
+  <text x="62" y="204" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">补异常处理</text>
+  <circle cx="50" cy="222" r="3" fill="#93C5FD" />
+  <text x="62" y="226" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">抽公共函数</text>
+
+  <text x="46" y="272" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#16A34A">局部可验证 · 风险最低</text>
+
+  
+  <line x1="314" y1="178" x2="344" y2="178" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+
+  
+  <rect x="354" y="68" width="276" height="228" rx="10" fill="#E8EAF0" />
+  <rect x="352" y="64" width="276" height="228" rx="10" fill="#FFFFFF" />
+
+  <rect x="368" y="78" width="96" height="24" rx="12" fill="#FFEDD5" />
+  <text x="416" y="95" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#EA580C">明确目标</text>
+
+  <text x="368" y="128" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1F2937">目标 + 授权代价</text>
+  <text x="368" y="148" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#6B7280">有边界 · 有量级 · 有方向</text>
+
+  <line x1="368" y1="162" x2="612" y2="162" stroke="#E5E7EB" stroke-width="1" />
+
+  <circle cx="372" cy="178" r="3" fill="#FDBA74" />
+  <text x="384" y="182" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">推翻现有假设</text>
+  <circle cx="372" cy="200" r="3" fill="#FDBA74" />
+  <text x="384" y="204" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">改接口 · 迁移数据</text>
+  <circle cx="372" cy="222" r="3" fill="#FDBA74" />
+  <text x="384" y="226" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#374151">承担回归风险</text>
+
+  <text x="368" y="272" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#EA580C">架构级 · 高风险高收益</text>
+
+  
+  <rect x="30" y="308" width="600" height="64" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1" />
+  <text x="330" y="334" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#9A3412">约束越少 → 风险边界越不清 → 模型自补最保守的隐性约束</text>
+  <text x="330" y="356" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#C2410C">破局：给它一个它没法保守对待的目标</text>
+</svg>
