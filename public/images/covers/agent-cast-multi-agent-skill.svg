@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="660" height="300" fill="url(#bgGrad)"/>
+
+  <!-- 颗粒纹理散点 -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="85" cy="42" r="2.2"/>
+    <circle cx="160" cy="88" r="1.6"/>
+    <circle cx="240" cy="35" r="2.6"/>
+    <circle cx="330" cy="70" r="1.8"/>
+    <circle cx="415" cy="28" r="2.1"/>
+    <circle cx="520" cy="60" r="1.5"/>
+    <circle cx="600" cy="40" r="2.4"/>
+    <circle cx="120" cy="150" r="1.7"/>
+    <circle cx="290" cy="130" r="2.0"/>
+    <circle cx="380" cy="160" r="1.6"/>
+    <circle cx="470" cy="120" r="2.2"/>
+    <circle cx="620" cy="145" r="1.8"/>
+    <circle cx="70" cy="215" r="1.9"/>
+    <circle cx="210" cy="200" r="1.5"/>
+    <circle cx="350" cy="225" r="2.1"/>
+    <circle cx="560" cy="210" r="1.7"/>
+    <circle cx="640" cy="250" r="2.0"/>
+    <circle cx="30" cy="110" r="1.4"/>
+    <circle cx="450" cy="180" r="1.9"/>
+    <circle cx="180" cy="270" r="1.6"/>
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="40" width="5" height="220" rx="2.5" fill="url(#accentGrad)"/>
+
+  <!-- 标题 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#FAFAF9">
+    <text x="70" y="88" font-size="22" font-weight="bold">
+      <tspan x="70" dy="0">开三个AI窗口复制粘贴太累？</tspan>
+      <tspan x="70" dy="28">用一个Skill让Claude和GPT</tspan>
+      <tspan x="70" dy="28">互相派活</tspan>
+    </text>
+  </g>
+
+  <!-- 副标题 -->
+  <text x="70" y="192" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">多模型协同不必人肉路由，一层传话就能互相派活</text>
+
+  <!-- 标签胶囊 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12">
+    <rect x="70" y="240" width="88" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="114" y="256" text-anchor="middle" fill="#D6D3D1">多模型协同</text>
+
+    <rect x="170" y="240" width="80" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="210" y="256" text-anchor="middle" fill="#D6D3D1">Agent</text>
+
+    <rect x="262" y="240" width="80" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="302" y="256" text-anchor="middle" fill="#D6D3D1">上手指南</text>
+  </g>
+
+  <!-- 右下角装饰：网络节点图 -->
+  <g transform="translate(560,205)" stroke="#F59E0B" stroke-width="1.6" fill="none" opacity="0.22">
+    <circle cx="0" cy="0" r="8"/>
+    <circle cx="-32" cy="-22" r="6"/>
+    <circle cx="26" cy="-28" r="6"/>
+    <circle cx="-18" cy="26" r="6"/>
+    <circle cx="30" cy="22" r="6"/>
+    <line x1="0" y1="0" x2="-32" y2="-22"/>
+    <line x1="0" y1="0" x2="26" y2="-28"/>
+    <line x1="0" y1="0" x2="-18" y2="26"/>
+    <line x1="0" y1="0" x2="30" y2="22"/>
+    <line x1="-32" y1="-22" x2="26" y2="-28"/>
+    <line x1="-18" y1="26" x2="30" y2="22"/>
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#barGrad)"/>
+</svg>
