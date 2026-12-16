@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accentH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <!-- 纸张颗粒纹理 -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="38" cy="24" r="1.6"/>
+    <circle cx="94" cy="71" r="2.2"/>
+    <circle cx="142" cy="18" r="1.2"/>
+    <circle cx="187" cy="96" r="2.6"/>
+    <circle cx="233" cy="42" r="1.5"/>
+    <circle cx="276" cy="128" r="2.0"/>
+    <circle cx="318" cy="64" r="1.3"/>
+    <circle cx="361" cy="17" r="2.4"/>
+    <circle cx="402" cy="112" r="1.7"/>
+    <circle cx="447" cy="53" r="2.1"/>
+    <circle cx="492" cy="140" r="1.4"/>
+    <circle cx="531" cy="36" r="2.5"/>
+    <circle cx="574" cy="88" r="1.8"/>
+    <circle cx="612" cy="27" r="1.2"/>
+    <circle cx="641" cy="126" r="2.3"/>
+    <circle cx="66" cy="158" r="1.9"/>
+    <circle cx="128" cy="182" r="1.4"/>
+    <circle cx="205" cy="165" r="2.2"/>
+    <circle cx="269" cy="196" r="1.6"/>
+    <circle cx="342" cy="172" r="2.0"/>
+    <circle cx="411" cy="201" r="1.3"/>
+    <circle cx="468" cy="168" r="2.4"/>
+    <circle cx="523" cy="205" r="1.7"/>
+    <circle cx="588" cy="176" r="2.1"/>
+    <circle cx="632" cy="214" r="1.5"/>
+    <circle cx="83" cy="238" r="2.2"/>
+    <circle cx="152" cy="263" r="1.6"/>
+    <circle cx="228" cy="247" r="1.9"/>
+    <circle cx="296" cy="272" r="1.3"/>
+    <circle cx="364" cy="253" r="2.3"/>
+    <circle cx="432" cy="278" r="1.5"/>
+    <circle cx="41" cy="284" r="1.9"/>
+    <circle cx="556" cy="266" r="2.0"/>
+    <circle cx="620" cy="282" r="1.4"/>
+    <polygon points="112,124 117,131 109,133"/>
+    <polygon points="389,132 393,140 385,141"/>
+    <polygon points="598,158 603,165 595,167"/>
+    <polygon points="175,236 180,243 172,245"/>
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="0" width="4.5" height="300" fill="url(#accent)"/>
+
+  <!-- 标题 -->
+  <text x="70" y="72" fill="#FAFAF9" font-family="'PingFang SC','Microsoft YaHei','Helvetica Neue',sans-serif" font-size="22" font-weight="700">
+    <tspan x="70" dy="0">GPT-6.3 Astra 能看视频</tspan>
+    <tspan x="70" dy="28">听声音？拆解 5 种玩法</tspan>
+    <tspan x="70" dy="28">哪些今天能用</tspan>
+  </text>
+
+  <!-- 副标题 -->
+  <text x="70" y="170" fill="#A8A29E" font-family="'PingFang SC','Microsoft YaHei','Helvetica Neue',sans-serif" font-size="13">
+    别再只把 AI 当聊天框，原生音视频理解让笔迹还原、解说都跑起来
+  </text>
+
+  <!-- 标签胶囊 -->
+  <g>
+    <rect x="70" y="240" width="88" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="114" y="256" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">上手指南</text>
+
+    <rect x="168" y="240" width="96" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="216" y="256" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">音视频理解</text>
+
+    <rect x="274" y="240" width="90" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="319" y="256" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">稳定性拆解</text>
+  </g>
+
+  <!-- 右下角装饰：播放图标 + 波形 -->
+  <g opacity="0.22" stroke="#EA580C" fill="none" stroke-width="2">
+    <circle cx="548" cy="216" r="30"/>
+    <polygon points="539,203 564,216 539,229" stroke="none" fill="#EA580C"/>
+  </g>
+  <g opacity="0.18" stroke="#A8A29E" fill="none" stroke-width="2" stroke-linecap="round">
+    <polyline points="596,232 596,212"/>
+    <polyline points="606,238 606,204"/>
+    <polyline points="616,232 616,216"/>
+    <polyline points="626,236 626,208"/>
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#accentH)"/>
+</svg>
