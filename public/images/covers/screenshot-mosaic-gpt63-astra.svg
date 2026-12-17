@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3F4A3C"/>
+      <stop offset="1" stop-color="#1A2218"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B9A6D"/>
+      <stop offset="1" stop-color="#6B7A4E"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B9A6D"/>
+      <stop offset="1" stop-color="#6B7A4E"/>
+    </linearGradient>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="1.3" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="27" cy="6" r="1" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="44" cy="20" r="1.6" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="16" cy="34" r="1.1" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="36" cy="41" r="1.4" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="52" cy="50" r="1" fill="#A8B89A" opacity="0.06"/>
+      <circle cx="5" cy="52" r="1.2" fill="#A8B89A" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+  <rect width="660" height="300" fill="url(#grain)"/>
+
+  <rect x="50" y="0" width="5" height="300" fill="url(#accent2)"/>
+
+  <text x="70" y="78" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#F0F4EC">
+    <tspan x="70" dy="0">打码截图还安全吗？</tspan>
+    <tspan x="70" dy="28">GPT-6.3 Astra 13 分钟</tspan>
+    <tspan x="70" dy="28">还原微信原文</tspan>
+  </text>
+
+  <text x="70" y="176" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8B89A">你给截图打上马赛克那一刻，心里默认它已经安全了</text>
+
+  <g>
+    <rect x="70" y="238" width="88" height="24" rx="12" fill="#5A664F" opacity="0.4"/>
+    <text x="114" y="254" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D4DEC8">马赛克还原</text>
+    <rect x="168" y="238" width="88" height="24" rx="12" fill="#5A664F" opacity="0.4"/>
+    <text x="212" y="254" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D4DEC8">多模态识别</text>
+    <rect x="266" y="238" width="88" height="24" rx="12" fill="#5A664F" opacity="0.4"/>
+    <text x="310" y="254" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D4DEC8">隐私安全</text>
+  </g>
+
+  <g opacity="0.25" stroke="#8B9A6D" fill="none" stroke-width="2">
+    <rect x="500" y="196" width="60" height="48" rx="4"/>
+    <rect x="512" y="208" width="12" height="12" fill="#8B9A6D" opacity="0.5"/>
+    <rect x="528" y="208" width="12" height="12"/>
+    <rect x="512" y="224" width="12" height="12"/>
+    <rect x="528" y="224" width="12" height="12"/>
+    <circle cx="556" cy="196" r="5" fill="#8B9A6D"/>
+    <circle cx="590" cy="240" r="26"/>
+    <line x1="608" y1="258" x2="628" y2="278" stroke-width="4"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#accent2)"/>
+</svg>

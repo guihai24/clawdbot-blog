@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="-apple-system, 'Segoe UI', sans-serif">
+<rect width="660" height="400" rx="12" fill="#FAFAFA" />
+<text x="330" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">遮盖方式的安全等级</text>
+<text x="330" y="60" text-anchor="middle" font-size="12" fill="#6B7280">核心标准：画面里能否找到可推断的痕迹</text>
+<g>
+<rect x="40" y="80" width="185" height="62" rx="10" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5" />
+<rect x="40" y="80" width="6" height="62" rx="3" fill="#DC2626" />
+<text x="62" y="106" font-size="13" font-weight="700" fill="#111827">半透明蒙层</text>
+<text x="62" y="126" font-size="11" fill="#DC2626">不安全 · 字还能透出来</text>
+</g>
+<g>
+<rect x="237" y="80" width="185" height="62" rx="10" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5" />
+<rect x="237" y="80" width="6" height="62" rx="3" fill="#EA580C" />
+<text x="259" y="106" font-size="13" font-weight="700" fill="#111827">马赛克（打块）</text>
+<text x="259" y="126" font-size="11" fill="#EA580C">有被还原风险</text>
+</g>
+<g>
+<rect x="434" y="80" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5" />
+<rect x="434" y="80" width="6" height="62" rx="3" fill="#D97706" />
+<text x="456" y="106" font-size="13" font-weight="700" fill="#111827">涂抹 / 高斯模糊</text>
+<text x="456" y="126" font-size="11" fill="#D97706">有一定风险 · 数值残留</text>
+</g>
+<line x1="132" y1="142" x2="330" y2="170" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<line x1="330" y1="142" x2="330" y2="170" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<line x1="527" y1="142" x2="330" y2="170" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<g>
+<rect x="40" y="180" width="185" height="74" rx="10" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.5" />
+<rect x="40" y="180" width="6" height="74" rx="3" fill="#16A34A" />
+<text x="62" y="208" font-size="13" font-weight="700" fill="#111827">不透明色块 / 涂黑</text>
+<text x="62" y="228" font-size="11" fill="#16A34A">基本安全 · 像素被覆盖</text>
+<text x="62" y="244" font-size="11" fill="#16A34A">下方信息已被抹除</text>
+</g>
+<g>
+<rect x="237" y="180" width="185" height="74" rx="10" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.5" />
+<rect x="237" y="180" width="6" height="74" rx="3" fill="#16A34A" />
+<text x="259" y="208" font-size="13" font-weight="700" fill="#111827">直接裁剪掉</text>
+<text x="259" y="228" font-size="11" fill="#16A34A">基本安全 · 前提裁干净</text>
+<text x="259" y="244" font-size="11" fill="#16A34A">别只裁掉一部分</text>
+</g>
+<g>
+<rect x="434" y="180" width="186" height="74" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5" />
+<rect x="434" y="180" width="6" height="74" rx="3" fill="#2563EB" />
+<text x="456" y="208" font-size="13" font-weight="700" fill="#111827">截图前遮住 / 局部重拍</text>
+<text x="456" y="228" font-size="11" fill="#2563EB">最安全 · 源头不产生信息</text>
+<text x="456" y="244" font-size="11" fill="#2563EB">从根上解决</text>
+</g>
+<line x1="132" y1="254" x2="330" y2="274" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<line x1="330" y1="254" x2="330" y2="274" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<line x1="527" y1="254" x2="330" y2="274" stroke="#D1D5DB" stroke-dasharray="5 5" />
+<rect x="100" y="274" width="460" height="46" rx="10" fill="#FEF3C7" stroke="#FCD34D" />
+<text x="330" y="293" text-anchor="middle" font-size="12" font-weight="700" fill="#92400E">能改的只有两处：别让区域产生像素，或把整块覆盖</text>
+<text x="330" y="311" text-anchor="middle" font-size="11" fill="#B45309">聊天记录建议：连气泡、时间戳、头像一起盖</text>
+<rect x="40" y="338" width="580" height="44" rx="10" fill="#FFFFFF" stroke="#E5E7EB" />
+<text x="330" y="357" text-anchor="middle" font-size="12" font-weight="600" fill="#111827">推荐做法：截图工具里的实心画笔 / 矩形，不透明即可</text>
+<text x="330" y="373" text-anchor="middle" font-size="11" fill="#6B7280">停止使用手动马赛克与模糊——它们都是“留下线索”的方式</text>
+</svg>
