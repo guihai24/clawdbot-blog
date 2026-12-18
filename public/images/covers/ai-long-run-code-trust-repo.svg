@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44403C"/>
+      <stop offset="1" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accentH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="660" height="300"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="660" height="300" fill="url(#bg)"/>
+
+    <!-- 散点纹理 -->
+    <g fill="#D6D3D1" opacity="0.06">
+      <circle cx="34" cy="42" r="26"/>
+      <circle cx="118" cy="268" r="18"/>
+      <circle cx="205" cy="26" r="12"/>
+      <circle cx="292" cy="290" r="22"/>
+      <circle cx="372" cy="58" r="9"/>
+      <circle cx="452" cy="276" r="16"/>
+      <circle cx="534" cy="40" r="20"/>
+      <circle cx="612" cy="248" r="13"/>
+      <circle cx="644" cy="96" r="17"/>
+      <circle cx="80" cy="150" r="11"/>
+      <circle cx="240" cy="168" r="8"/>
+      <circle cx="410" cy="196" r="14"/>
+    </g>
+
+    <!-- 左侧强调线 -->
+    <rect x="50" y="40" width="5" height="210" fill="url(#accent)" rx="2.5"/>
+
+    <!-- 标题 -->
+    <text x="70" y="100" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">
+      <tspan x="70" dy="0">AI 跑几小时交回的代码，</tspan>
+      <tspan x="70" dy="28">你敢直接合并吗？</tspan>
+    </text>
+
+    <!-- 副标题 -->
+    <text x="70" y="158" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">
+      会话越跑越长，问题不在模型，在你的仓库还没为长时委派做好准备
+    </text>
+
+    <!-- 标签胶囊 -->
+    <g>
+      <rect x="70" y="240" width="84" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+      <text x="112" y="256" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">长时委派</text>
+
+      <rect x="164" y="240" width="84" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+      <text x="206" y="256" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">仓库配置</text>
+
+      <rect x="258" y="240" width="76" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+      <text x="296" y="256" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">合并审查</text>
+    </g>
+
+    <!-- 右下角装饰：分支/提交节点 -->
+    <g opacity="0.22" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round">
+      <line x1="500" y1="200" x2="500" y2="278"/>
+      <line x1="560" y1="200" x2="560" y2="228"/>
+      <line x1="560" y1="228" x2="500" y2="228" stroke-dasharray="5 6"/>
+      <line x1="560" y1="262" x2="560" y2="278"/>
+      <circle cx="500" cy="200" r="7" fill="#1C1917" stroke="#F59E0B" stroke-width="2"/>
+      <circle cx="560" cy="200" r="7" fill="#1C1917" stroke="#F59E0B" stroke-width="2"/>
+      <circle cx="500" cy="278" r="7" fill="#1C1917" stroke="#F59E0B" stroke-width="2"/>
+      <circle cx="560" cy="278" r="7" fill="#1C1917" stroke="#EA580C" stroke-width="2"/>
+    </g>
+
+    <!-- 右下角装饰：放大镜（审查） -->
+    <g opacity="0.16" fill="none" stroke="#D6D3D1" stroke-width="2.4" stroke-linecap="round">
+      <circle cx="618" cy="296" r="0"/>
+    </g>
+
+    <!-- 底部色条 -->
+    <rect x="0" y="293" width="660" height="7" fill="url(#accentH)"/>
+  </g>
+</svg>
