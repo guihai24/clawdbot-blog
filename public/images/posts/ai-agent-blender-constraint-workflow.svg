@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+  <rect width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2937">规模放大，错误也放大</text>
+  <text x="330" y="66" text-anchor="middle" font-size="12" fill="#6B7280">同一个被忽略的小毛病，在 3D 场景里会变成几十上百 GB</text>
+
+  
+  <rect x="44" y="100" width="240" height="220" rx="12" fill="#FFFFFF" filter="url(#shadow)" />
+  <rect x="44" y="100" width="240" height="6" rx="3" fill="#2563EB" />
+  <text x="64" y="140" font-size="15" font-weight="700" fill="#2563EB">小规模：感知不到</text>
+
+  <circle cx="110" cy="210" r="26" fill="#DBEAFE" />
+  <text x="110" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#2563EB">1</text>
+  <text x="110" y="252" text-anchor="middle" font-size="11" fill="#6B7280">一个物件</text>
+
+  <circle cx="190" cy="210" r="26" fill="#DBEAFE" />
+  <text x="190" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#2563EB">1</text>
+  <text x="190" y="252" text-anchor="middle" font-size="11" fill="#6B7280">一个镜头</text>
+
+  <text x="164" y="296" text-anchor="middle" font-size="12" fill="#16A34A">多存一份贴图 → 无感</text>
+
+  
+  <line x1="300" y1="210" x2="356" y2="210" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5" />
+  <polygon points="356,204 370,210 356,216" fill="#9CA3AF" />
+  <text x="335" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#D97706">×100</text>
+
+  
+  <rect x="376" y="100" width="240" height="220" rx="12" fill="#FFFFFF" filter="url(#shadow)" />
+  <rect x="376" y="100" width="240" height="6" rx="3" fill="#EA580C" />
+  <text x="396" y="140" font-size="15" font-weight="700" fill="#EA580C">大规模：一起炸</text>
+
+  <g fill="#FED7AA">
+    <circle cx="412" cy="186" r="12" /><circle cx="440" cy="186" r="12" /><circle cx="468" cy="186" r="12" />
+    <circle cx="412" cy="214" r="12" /><circle cx="440" cy="214" r="12" /><circle cx="468" cy="214" r="12" />
+    <circle cx="412" cy="242" r="12" /><circle cx="440" cy="242" r="12" /><circle cx="468" cy="242" r="12" />
+  </g>
+  <text x="440" y="218" text-anchor="middle" font-size="11" font-weight="700" fill="#EA580C">×100 棵树</text>
+
+  <rect x="520" y="180" width="76" height="76" rx="10" fill="#FFEDD5" />
+  <text x="558" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="#EA580C">14</text>
+  <text x="558" y="232" text-anchor="middle" font-size="10" fill="#6B7280">个镜头</text>
+
+  <text x="496" y="296" text-anchor="middle" font-size="12" fill="#DC2626">几十上百 GB → 钱包告急</text>
+
+  
+  <rect x="44" y="342" width="572" height="40" rx="10" fill="#F3F4F6" />
+  <text x="330" y="367" text-anchor="middle" font-size="12" fill="#374151">真正的门槛：当 Agent 跑长任务、烧资源时，如何防止电脑和钱包一起搞炸</text>
+</svg>

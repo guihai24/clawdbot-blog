@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2937">开工前先立规矩：三件基建</text>
+  <text x="330" y="60" text-anchor="middle" font-size="12" fill="#6B7280">别急着让 Agent 立刻开始任务</text>
+
+  <g filter="url(#sh)">
+    <rect x="30" y="90" width="180" height="150" rx="12" fill="#FFFFFF" />
+    <rect x="30" y="90" width="180" height="6" rx="3" fill="#2563EB" />
+    <circle cx="58" cy="126" r="15" fill="#2563EB" />
+    <text x="58" y="131" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="82" y="131" font-size="13" font-weight="700" fill="#2563EB">性能预算</text>
+    <text x="48" y="162" font-size="11" fill="#374151">环境检测 + 实跑测试</text>
+    <text x="48" y="182" font-size="11" fill="#374151">按机器定资源预算</text>
+    <text x="48" y="202" font-size="11" fill="#374151">可运行的自动检查</text>
+    <text x="48" y="222" font-size="11" fill="#374151">每次修改自动体检</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="240" y="90" width="180" height="150" rx="12" fill="#FFFFFF" />
+    <rect x="240" y="90" width="180" height="6" rx="3" fill="#EA580C" />
+    <circle cx="268" cy="126" r="15" fill="#EA580C" />
+    <text x="268" y="131" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="292" y="131" font-size="13" font-weight="700" fill="#EA580C">坑变规则</text>
+    <text x="258" y="162" font-size="11" fill="#374151">反复出现的模式</text>
+    <text x="258" y="182" font-size="11" fill="#374151">写成规则与检查代码</text>
+    <text x="258" y="202" font-size="11" fill="#374151">树原型共享 33→2GB</text>
+    <text x="258" y="222" font-size="11" fill="#374151">工程模块化去重</text>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="450" y="90" width="180" height="150" rx="12" fill="#FFFFFF" />
+    <rect x="450" y="90" width="180" height="6" rx="3" fill="#9333EA" />
+    <circle cx="478" cy="126" r="15" fill="#9333EA" />
+    <text x="478" y="131" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="502" y="131" font-size="13" font-weight="700" fill="#9333EA">交叉审查</text>
+    <text x="468" y="162" font-size="11" fill="#374151">多子 Agent 评审团</text>
+    <text x="468" y="182" font-size="11" fill="#374151">历史·结构·材质</text>
+    <text x="468" y="202" font-size="11" fill="#374151">光影·运镜·真实感</text>
+    <text x="468" y="222" font-size="11" fill="#374151">问题交回修改</text>
+  </g>
+
+  <line x1="210" y1="165" x2="240" y2="165" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4" />
+  <line x1="420" y1="165" x2="450" y2="165" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4" />
+
+  <g filter="url(#sh)">
+    <rect x="150" y="285" width="360" height="72" rx="12" fill="#FFFFFF" />
+    <rect x="150" y="285" width="6" height="72" rx="3" fill="#16A34A" />
+    <text x="176" y="312" font-size="13" font-weight="700" fill="#16A34A">体检是流程的一部分</text>
+    <text x="176" y="334" font-size="11" fill="#374151">写进 AGENTS.md，遇到新问题主动完善</text>
+    <text x="176" y="352" font-size="9.9" fill="#374151">技术错误自动拦截 · 性能问题结合实际判断</text>
+  </g>
+
+  <line x1="330" y1="240" x2="330" y2="285" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4" />
+</svg>
