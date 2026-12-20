@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">开工前第一步：让它先测自己的机器</text>
+  <text x="330" y="62" text-anchor="middle" font-size="12" fill="#64748b">先实测，再按结果定策略，而不是套默认参数</text>
+
+  
+  <rect x="40" y="90" width="170" height="96" rx="12" fill="#ffffff" filter="url(#sh)" />
+  <circle cx="66" cy="118" r="14" fill="#2563EB" />
+  <text x="66" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="88" y="123" font-size="13" font-weight="700" fill="#0f172a">环境检测</text>
+  <text x="60" y="148" font-size="11" fill="#475569">CPU · 内存 · 显存</text>
+  <text x="60" y="165" font-size="11" fill="#475569">硬盘余量 · Blender 版本</text>
+  <text x="60" y="178" font-size="11" fill="#475569">硬件加速状态</text>
+
+  
+  <rect x="245" y="90" width="170" height="96" rx="12" fill="#ffffff" filter="url(#sh)" />
+  <circle cx="271" cy="118" r="14" fill="#EA580C" />
+  <text x="271" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="293" y="123" font-size="13" font-weight="700" fill="#0f172a">小样本验证</text>
+  <text x="265" y="148" font-size="11" fill="#475569">创建 → 保存 → 渲染</text>
+  <text x="265" y="165" font-size="11" fill="#475569">跑通整条链路</text>
+  <text x="265" y="178" font-size="11" fill="#475569">确认无隐藏阻塞</text>
+
+  
+  <rect x="450" y="90" width="170" height="96" rx="12" fill="#ffffff" filter="url(#sh)" />
+  <circle cx="476" cy="118" r="14" fill="#16A34A" />
+  <text x="476" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="498" y="123" font-size="13" font-weight="700" fill="#0f172a">定资源策略</text>
+  <text x="470" y="148" font-size="11" fill="#475569">并发上限 · 渲染策略</text>
+  <text x="470" y="165" font-size="11" fill="#475569">缓存清理规则</text>
+  <text x="470" y="178" font-size="11" fill="#475569">按占用排队</text>
+
+  
+  <line x1="212" y1="138" x2="241" y2="138" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" />
+  <polygon points="241,138 232,133 232,143" fill="#94a3b8" />
+  <line x1="417" y1="138" x2="446" y2="138" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" />
+  <polygon points="446,138 437,133 437,143" fill="#94a3b8" />
+
+  
+  <rect x="40" y="215" width="580" height="110" rx="12" fill="#ffffff" filter="url(#sh)" />
+  <rect x="40" y="215" width="580" height="32" rx="12" fill="#f1f5f9" />
+  <text x="60" y="236" font-size="12" font-weight="700" fill="#0f172a">硬件差异如何影响策略</text>
+
+  <rect x="205" y="222" width="195" height="82" rx="8" fill="#EFF6FF" />
+  <text x="302" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">低配机器</text>
+  <text x="302" y="264" text-anchor="middle" font-size="11" fill="#475569">并发 1 · 跑完再开</text>
+  <text x="302" y="280" text-anchor="middle" font-size="11" fill="#475569">低采样预览 · 频繁清理</text>
+  <text x="302" y="296" text-anchor="middle" font-size="11" fill="#475569">按需加载 + 空间分区</text>
+
+  <rect x="410" y="222" width="195" height="82" rx="8" fill="#F0FDF4" />
+  <text x="507" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#16A34A">高配机器</text>
+  <text x="507" y="264" text-anchor="middle" font-size="11" fill="#475569">并发多个 · 排队控制</text>
+  <text x="507" y="280" text-anchor="middle" font-size="11" fill="#475569">放开渲染 · 保留版本</text>
+  <text x="507" y="296" text-anchor="middle" font-size="11" fill="#475569">整体载入 · 留足余量</text>
+
+  <text x="120" y="262" font-size="11" fill="#64748b">判断依据</text>
+  <text x="120" y="280" font-size="11" fill="#64748b">= 实测结果</text>
+
+  
+  <rect x="40" y="343" width="580" height="40" rx="10" fill="#FFF7ED" />
+  <text x="60" y="368" font-size="12" fill="#EA580C">💡 体检不是事后补救，而是流程的一部分 —— 写进 AGENTS.md，规则自己会长大</text>
+</svg>

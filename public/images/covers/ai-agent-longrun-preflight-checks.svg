@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44403C"/>
+      <stop offset="1" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="30" cy="40" r="3"/>
+    <circle cx="95" cy="15" r="2"/>
+    <circle cx="160" cy="70" r="4"/>
+    <circle cx="240" cy="30" r="2.5"/>
+    <circle cx="310" cy="90" r="3"/>
+    <circle cx="380" cy="25" r="2"/>
+    <circle cx="450" cy="60" r="3.5"/>
+    <circle cx="520" cy="20" r="2"/>
+    <circle cx="590" cy="75" r="3"/>
+    <circle cx="630" cy="150" r="2.5"/>
+    <circle cx="55" cy="150" r="2"/>
+    <circle cx="130" cy="120" r="3"/>
+    <circle cx="205" cy="170" r="2"/>
+    <circle cx="280" cy="130" r="3.5"/>
+    <circle cx="355" cy="180" r="2"/>
+    <circle cx="420" cy="140" r="3"/>
+    <circle cx="495" cy="185" r="2.5"/>
+    <circle cx="560" cy="120" r="2"/>
+    <circle cx="615" cy="220" r="3"/>
+    <circle cx="40" cy="230" r="2.5"/>
+    <circle cx="115" cy="265" r="2"/>
+    <circle cx="190" cy="215" r="3"/>
+    <circle cx="260" cy="275" r="2"/>
+    <circle cx="330" cy="235" r="3.5"/>
+    <circle cx="400" cy="285" r="2"/>
+    <circle cx="470" cy="265" r="2.5"/>
+    <circle cx="540" cy="280" r="3"/>
+    <circle cx="600" cy="255" r="2"/>
+  </g>
+
+  <rect x="50" y="0" width="4.5" height="300" fill="url(#acc)"/>
+
+  <text font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FAFAF9" font-size="22" font-weight="700">
+    <tspan x="70" y="72">让AI跑48小时做项目，</tspan>
+    <tspan x="70" y="100">先让它自建</tspan>
+    <tspan x="70" y="128">3道检查</tspan>
+  </text>
+
+  <text x="70" y="158" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">AI 连跑 48 小时重做一个大项目，只会把小错误放大 1000 倍</text>
+
+  <g>
+    <rect x="70" y="238" width="82" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="111" y="255" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">工程纪律</text>
+
+    <rect x="162" y="238" width="82" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="203" y="255" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">长跑项目</text>
+
+    <rect x="254" y="238" width="82" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="295" y="255" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">上手指南</text>
+  </g>
+
+  <g fill="none" stroke="#EA580C" stroke-width="2" opacity="0.22">
+    <rect x="500" y="195" width="46" height="46" rx="8"/>
+    <line x1="523" y1="195" x2="523" y2="241"/>
+    <line x1="500" y1="218" x2="546" y2="218"/>
+  </g>
+
+  <g fill="none" stroke="#A8A29E" stroke-width="1.6" opacity="0.18">
+    <circle cx="590" cy="218" r="22"/>
+    <path d="M590 202 V234 M578 212 L590 210 L602 212 M578 224 L590 226 L602 224"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#accH)"/>
+</svg>
