@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="40" cy="40" r="3"/>
+    <circle cx="120" cy="18" r="2"/>
+    <circle cx="210" cy="60" r="4"/>
+    <circle cx="300" cy="28" r="2"/>
+    <circle cx="390" cy="70" r="3"/>
+    <circle cx="470" cy="34" r="2"/>
+    <circle cx="560" cy="58" r="4"/>
+    <circle cx="630" cy="22" r="2"/>
+    <circle cx="80" cy="120" r="2"/>
+    <circle cx="180" cy="150" r="3"/>
+    <circle cx="270" cy="110" r="2"/>
+    <circle cx="360" cy="160" r="4"/>
+    <circle cx="450" cy="120" r="2"/>
+    <circle cx="540" cy="150" r="3"/>
+    <circle cx="620" cy="110" r="2"/>
+    <circle cx="60" cy="220" r="3"/>
+    <circle cx="150" cy="260" r="2"/>
+    <circle cx="250" cy="210" r="4"/>
+    <circle cx="340" cy="270" r="2"/>
+    <circle cx="430" cy="230" r="3"/>
+    <circle cx="520" cy="260" r="2"/>
+    <circle cx="610" cy="210" r="4"/>
+    <circle cx="30" cy="170" r="2"/>
+    <circle cx="300" cy="90" r="2"/>
+    <circle cx="500" cy="90" r="3"/>
+  </g>
+
+  <rect x="50" y="0" width="5" height="300" fill="url(#accent)"/>
+
+  <text x="70" y="72" fill="#FAFAF9" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold">
+    <tspan x="70" dy="0">AI编程助手总犯蠢？</tspan>
+    <tspan x="70" dy="28">12个Agent技能对症下药</tspan>
+  </text>
+
+  <text x="70" y="132" fill="#A8A29E" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">
+    AI 编程助手总在同一个地方摔跤：不写测试就动手、你的需求有洞它不问
+  </text>
+
+  <g>
+    <rect x="70" y="236" width="84" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="112" y="253" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">上手指南</text>
+
+    <rect x="164" y="236" width="96" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="212" y="253" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">Agent 技能</text>
+
+    <rect x="270" y="236" width="84" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="312" y="253" fill="#D6D3D1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" text-anchor="middle">避坑指南</text>
+  </g>
+
+  <g opacity="0.22" stroke="#EA580C" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="510" y="196" width="56" height="44" rx="6"/>
+    <path d="M524 212 L534 220 L524 228"/>
+    <path d="M540 228 L552 228"/>
+    <path d="M538 196 L538 186 L552 186 L552 196"/>
+  </g>
+
+  <g opacity="0.18" stroke="#D6D3D1" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="600" cy="238" r="22"/>
+    <path d="M590 238 L597 245 L612 230"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#bar)"/>
+</svg>
