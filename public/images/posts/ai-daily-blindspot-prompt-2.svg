@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <rect width="660" height="400" rx="12" fill="#FAFAFA" />
+  <text x="330" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">最近发展区：只推「刚刚好」的那一层</text>
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  
+  <rect x="40" y="70" width="170" height="76" rx="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" filter="url(#sh)" />
+  <text x="125" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#6B7280">太浅</text>
+  <text x="125" y="124" text-anchor="middle" font-size="11" fill="#9CA3AF">扫一眼就过</text>
+
+  <rect x="230" y="62" width="200" height="92" rx="10" fill="#2563EB" filter="url(#sh)" />
+  <text x="330" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">刚刚好</text>
+  <text x="330" y="120" text-anchor="middle" font-size="11" fill="#DBEAFE">有点挑战，引导下能懂</text>
+  <text x="330" y="138" text-anchor="middle" font-size="11" fill="#DBEAFE">增量最大</text>
+
+  <rect x="450" y="70" width="170" height="76" rx="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" filter="url(#sh)" />
+  <text x="535" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#6B7280">太深</text>
+  <text x="535" y="124" text-anchor="middle" font-size="11" fill="#9CA3AF">看两行就关掉</text>
+
+  <line x1="40" y1="162" x2="620" y2="162" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="40" y="158" font-size="10" fill="#9CA3AF">低难度</text>
+  <text x="620" y="158" text-anchor="end" font-size="10" fill="#9CA3AF">高难度</text>
+
+  
+  <text x="40" y="196" font-size="13" font-weight="700" fill="#111827">在这条带上加四道锁</text>
+  <line x1="40" y1="206" x2="620" y2="206" stroke="#E5E7EB" stroke-width="1" />
+
+  <g>
+    <rect x="40" y="220" width="140" height="68" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5" filter="url(#sh)" />
+    <text x="110" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#D97706">① 难度档位</text>
+    <text x="110" y="268" text-anchor="middle" font-size="10" fill="#6B7280">拦太浅与太深</text>
+  </g>
+  <g>
+    <rect x="200" y="220" width="140" height="68" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5" filter="url(#sh)" />
+    <text x="270" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#16A34A">② 可核实来源</text>
+    <text x="270" y="268" text-anchor="middle" font-size="10" fill="#6B7280">拦一本正经胡说</text>
+  </g>
+  <g>
+    <rect x="360" y="220" width="140" height="68" rx="10" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1.5" filter="url(#sh)" />
+    <text x="430" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#9333EA">③ 防重复</text>
+    <text x="430" y="268" text-anchor="middle" font-size="10" fill="#6B7280">拦三天开始循环</text>
+  </g>
+  <g>
+    <rect x="520" y="220" width="100" height="68" rx="10" fill="#EA580C" filter="url(#sh)" />
+    <text x="570" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">④ 三题</text>
+    <text x="570" y="264" text-anchor="middle" font-size="10" fill="#FFEDD5">验证闭环</text>
+    <text x="570" y="279" text-anchor="middle" font-size="10" fill="#FFEDD5">读懂≠看到</text>
+  </g>
+
+  <line x1="110" y1="154" x2="330" y2="154" stroke="#2563EB" stroke-width="0" />
+  <path d="M330 154 L330 156" stroke="none" />
+  <path d="M570 156 Q570 190 570 214" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="3 4" fill="none" />
+  <text x="40" y="316" font-size="11" fill="#9CA3AF">核心：可理解输入 = 难度上浮一点点。四道锁把「刚好的那一层」变成可重复的推送。</text>
+</svg>
