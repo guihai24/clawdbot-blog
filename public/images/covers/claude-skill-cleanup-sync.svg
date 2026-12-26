@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44403C"/>
+      <stop offset="1" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="38" cy="44" r="2"/>
+    <circle cx="122" cy="88" r="1.5"/>
+    <circle cx="196" cy="32" r="2.5"/>
+    <circle cx="268" cy="118" r="1.8"/>
+    <circle cx="332" cy="52" r="2"/>
+    <circle cx="404" cy="96" r="1.4"/>
+    <circle cx="468" cy="28" r="2.2"/>
+    <circle cx="544" cy="72" r="1.6"/>
+    <circle cx="612" cy="40" r="2"/>
+    <circle cx="86" cy="152" r="1.6"/>
+    <circle cx="176" cy="196" r="2"/>
+    <circle cx="252" cy="164" r="1.4"/>
+    <circle cx="318" cy="210" r="2.4"/>
+    <circle cx="392" cy="150" r="1.7"/>
+    <circle cx="452" cy="204" r="2"/>
+    <circle cx="520" cy="130" r="1.5"/>
+    <circle cx="588" cy="176" r="2.1"/>
+    <circle cx="624" cy="248" r="1.8"/>
+    <circle cx="58" cy="242" r="2"/>
+    <circle cx="140" cy="268" r="1.5"/>
+    <circle cx="220" cy="252" r="1.9"/>
+    <circle cx="296" cy="280" r="1.4"/>
+    <circle cx="368" cy="262" r="2.1"/>
+    <circle cx="438" cy="286" r="1.6"/>
+  </g>
+
+  <rect x="50" y="30" width="5" height="240" fill="url(#accent)"/>
+
+  <text x="70" y="78" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">
+    <tspan x="70" dy="0">AI助手越用越笨？</tspan>
+    <tspan x="70" dy="28">295个Skill砍到135个</tspan>
+    <tspan x="70" dy="28">才明白</tspan>
+  </text>
+
+  <text x="70" y="188" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">
+    叠规则装插件越装越臃肿，新模型反被旧脚手架拖累
+  </text>
+
+  <g>
+    <rect x="70" y="236" width="92" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="116" y="252" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">Skill 清理</text>
+
+    <rect x="172" y="236" width="100" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="222" y="252" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">脚手架负债</text>
+
+    <rect x="282" y="236" width="92" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="328" y="252" text-anchor="middle" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#D6D3D1">跨机同步</text>
+  </g>
+
+  <g opacity="0.22" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="516" y="196" width="64" height="52" rx="6"/>
+    <line x1="532" y1="214" x2="564" y2="214"/>
+    <line x1="532" y1="226" x2="556" y2="226"/>
+    <circle cx="524" cy="208" r="3" fill="#EA580C" stroke="none"/>
+    <path d="M588 214 L610 196 L610 232 Z"/>
+    <line x1="610" y1="208" x2="624" y2="208"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#bar)"/>
+</svg>
