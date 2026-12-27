@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <text x="330" y="36" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">以前：各接各的</text>
+
+  <rect x="40" y="56" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#sh)" />
+  <text x="100" y="83" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">智能体</text>
+
+  <rect x="250" y="58" width="150" height="40" rx="10" fill="#FEF2F2" stroke="#FCA5A5" />
+  <text x="325" y="83" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#B91C1C">生图 · API A</text>
+  <rect x="250" y="106" width="150" height="40" rx="10" fill="#FEF2F2" stroke="#FCA5A5" />
+  <text x="325" y="131" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#B91C1C">视频 · 注册/计费</text>
+  <rect x="250" y="154" width="150" height="40" rx="10" fill="#FEF2F2" stroke="#FCA5A5" />
+  <text x="325" y="179" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#B91C1C">语音 · SDK B</text>
+
+  <line x1="160" y1="78" x2="250" y2="78" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5 4" />
+  <line x1="160" y1="92" x2="250" y2="126" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5 4" />
+  <line x1="160" y1="98" x2="250" y2="174" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5 4" />
+
+  <text x="460" y="110" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#9CA3AF">每家格式不同</text>
+  <text x="460" y="132" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#9CA3AF">各自适配代码</text>
+
+  <line x1="40" y1="214" x2="620" y2="214" stroke="#E5E7EB" stroke-width="1.5" stroke-dasharray="4 6" />
+
+  <text x="330" y="248" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">现在：接一次，全都通</text>
+
+  <rect x="40" y="268" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#sh)" />
+  <text x="100" y="295" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">智能体</text>
+
+  <rect x="210" y="268" width="120" height="44" rx="10" fill="#2563EB" filter="url(#sh)" />
+  <text x="270" y="295" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">MCP</text>
+
+  <line x1="160" y1="290" x2="210" y2="290" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="5 4" />
+
+  <rect x="380" y="252" width="240" height="84" rx="12" fill="#ECFDF5" stroke="#86EFAC" filter="url(#sh)" />
+  <text x="500" y="276" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#16A34A">OpenRouter 模型市场</text>
+  <text x="500" y="299" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#15803D">生图 · 视频 · 语音 · 换模型</text>
+  <text x="500" y="321" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#15803D">一句话调用，换个模型名即可</text>
+
+  <line x1="330" y1="290" x2="380" y2="290" stroke="#16A34A" stroke-width="1.8" stroke-dasharray="5 4" />
+
+  <text x="330" y="382" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#6B7280">学习成本 · 适配成本 · 切换成本 → 一次性收敛</text>
+</svg>

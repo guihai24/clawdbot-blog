@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+  <rect width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2937">三个客户端的 OpenRouter MCP 接入方式</text>
+
+  
+  <rect x="230" y="150" width="200" height="56" rx="12" fill="#2563EB" filter="url(#shadow)" />
+  <text x="330" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">OpenRouter MCP</text>
+  <text x="330" y="194" text-anchor="middle" font-size="11" fill="#DBEAFE">https://openrouter.ai/mcp</text>
+
+  
+  <rect x="40" y="80" width="180" height="132" rx="12" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#shadow)" />
+  <rect x="40" y="80" width="180" height="34" rx="12" fill="#9333EA" />
+  <rect x="40" y="100" width="180" height="14" fill="#9333EA" />
+  <text x="130" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Claude Code</text>
+  <text x="56" y="136" font-size="11" fill="#374151">1. claude mcp add</text>
+  <text x="56" y="156" font-size="11" fill="#374151">　 命令注册服务器</text>
+  <text x="56" y="176" font-size="11" fill="#374151">2. 引导账号授权</text>
+  <text x="56" y="196" font-size="11" fill="#374151">3. 重启并询问可用工具</text>
+
+  
+  <rect x="440" y="80" width="180" height="132" rx="12" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#shadow)" />
+  <rect x="440" y="80" width="180" height="34" rx="12" fill="#EA580C" />
+  <rect x="440" y="100" width="180" height="14" fill="#EA580C" />
+  <text x="530" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Cursor</text>
+  <text x="456" y="136" font-size="11" fill="#374151">1. 设置 → MCP 段</text>
+  <text x="456" y="156" font-size="11" fill="#374151">2. 社区注册入口添加</text>
+  <text x="456" y="176" font-size="11" fill="#374151">3. 填入 OpenRouter API key</text>
+  <text x="456" y="196" font-size="11" fill="#374151">4. 以 openrouter.ai/mcp 为准</text>
+
+  
+  <rect x="150" y="256" width="360" height="112" rx="12" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#shadow)" />
+  <rect x="150" y="256" width="360" height="34" rx="12" fill="#16A34A" />
+  <rect x="150" y="276" width="360" height="14" fill="#16A34A" />
+  <text x="330" y="278" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Codex / OpenCode 及其他 MCP 客户端</text>
+  <text x="170" y="316" font-size="11" fill="#374151">在 MCP 配置文件中添加指向 https://openrouter.ai/mcp 的条目</text>
+  <text x="170" y="338" font-size="11" fill="#374151">填入 API key；差异只在配置文件位置，以各家官方文档为准</text>
+
+  
+  <path d="M220 146 L160 152" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 4" fill="none" />
+  <path d="M440 146 L500 152" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 4" fill="none" />
+  <path d="M330 206 L330 256" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 4" fill="none" />
+
+  <text x="330" y="388" text-anchor="middle" font-size="11" fill="#6B7280">统一思路：加配置 → 填 API key → 重启 → 测试「你能生成图片吗」</text>
+</svg>
