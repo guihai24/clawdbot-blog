@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+<defs>
+<filter id="s1" x="-10%" y="-10%" width="120%" height="130%">
+<feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.08" />
+</filter>
+</defs>
+<rect width="660" height="400" rx="12" fill="#FAFAFA" />
+<text x="330" y="34" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">两份测试，测的是完全不同的东西</text>
+<line x1="330" y1="50" x2="330" y2="300" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 6" />
+
+<rect x="28" y="66" width="272" height="150" rx="12" fill="#FFFFFF" filter="url(#s1)" />
+<rect x="28" y="66" width="272" height="6" rx="3" fill="#2563EB" />
+<text x="48" y="100" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2563EB">Live test 实况测试</text>
+<text x="48" y="128" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">取最近一个月真实开源 PR</text>
+<text x="48" y="152" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">看开发者是否照评论改代码</text>
+<rect x="48" y="170" width="232" height="30" rx="8" fill="#EFF6FF" />
+<text x="164" y="190" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">测：人类觉得有没有用</text>
+
+<rect x="360" y="66" width="272" height="150" rx="12" fill="#FFFFFF" filter="url(#s1)" />
+<rect x="360" y="66" width="272" height="6" rx="3" fill="#EA580C" />
+<text x="380" y="100" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#EA580C">Fixed test 固定测试</text>
+<text x="380" y="128" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">50 个已知有 bug 的 PR</text>
+<text x="380" y="152" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#374151">日期固定在 2026-09-08</text>
+<rect x="380" y="170" width="232" height="30" rx="8" fill="#FFF7ED" />
+<text x="496" y="190" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#C2410C">测：该找的找出了几个</text>
+
+<path d="M164 216 L164 240 L496 240 L496 216" fill="none" stroke="#9333EA" stroke-width="2" stroke-dasharray="5 5" />
+<circle cx="330" cy="240" r="4" fill="#9333EA" />
+
+<rect x="150" y="216" width="0" height="0" />
+<rect x="70" y="252" width="520" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" />
+<text x="330" y="276" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#6D28D9">两者互补，缺一不可</text>
+<text x="330" y="297" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#4B5563">找不到 bug → 人类不觉得有用；全找到但垃圾评论多 → 也没用</text>
+
+<rect x="70" y="326" width="520" height="52" rx="12" fill="#FFFFFF" filter="url(#s1)" />
+<text x="90" y="350" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#16A34A">进榜规则</text>
+<text x="90" y="368" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4B5563">两份都得有成绩 · 厂商基准不计入 · 只收专职在售产品</text>
+</svg>
