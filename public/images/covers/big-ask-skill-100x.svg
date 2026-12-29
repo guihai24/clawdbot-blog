@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="660" height="300" fill="url(#bgGrad)"/>
+
+  <!-- 散点纹理 -->
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="38" cy="42" r="2.4"/>
+    <circle cx="96" cy="18" r="1.6"/>
+    <circle cx="152" cy="72" r="2"/>
+    <circle cx="214" cy="34" r="1.4"/>
+    <circle cx="268" cy="108" r="2.6"/>
+    <circle cx="330" cy="26" r="1.8"/>
+    <circle cx="392" cy="88" r="2.2"/>
+    <circle cx="452" cy="48" r="1.5"/>
+    <circle cx="516" cy="122" r="2.3"/>
+    <circle cx="582" cy="30" r="1.7"/>
+    <circle cx="630" cy="86" r="2"/>
+    <circle cx="72" cy="164" r="1.5"/>
+    <circle cx="140" cy="212" r="2.4"/>
+    <circle cx="206" cy="182" r="1.6"/>
+    <circle cx="282" cy="236" r="2"/>
+    <circle cx="352" cy="196" r="1.4"/>
+    <circle cx="420" cy="264" r="2.5"/>
+    <circle cx="486" cy="224" r="1.7"/>
+    <circle cx="552" cy="270" r="1.9"/>
+    <circle cx="614" cy="198" r="2.2"/>
+    <circle cx="24" cy="238" r="1.8"/>
+    <circle cx="176" cy="128" r="1.3"/>
+    <circle cx="310" cy="152" r="2.1"/>
+    <circle cx="548" cy="160" r="1.6"/>
+    <path d="M0 0 L660 0 L660 300 L0 300 Z" fill="none"/>
+  </g>
+
+  <!-- 左侧强调线 -->
+  <rect x="50" y="38" width="5" height="212" rx="2.5" fill="url(#accentGrad)"/>
+
+  <!-- 标题 -->
+  <text x="70" y="92" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">
+    <tspan x="70" dy="0">敢跟 AI 喊 100 倍的人</tspan>
+    <tspan x="70" dy="28">反而少返工</tspan>
+  </text>
+
+  <!-- 副标题 -->
+  <text x="70" y="160" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">喊 10% 只会修 SQL，喊 100 倍才逼它换思路</text>
+
+  <!-- 标签胶囊 -->
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">
+    <rect x="70" y="240" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="113" y="256" text-anchor="middle">上手指南</text>
+
+    <rect x="168" y="240" width="98" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="217" y="256" text-anchor="middle">狮子大开口</text>
+
+    <rect x="278" y="240" width="80" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="318" y="256" text-anchor="middle">少返工</text>
+  </g>
+
+  <!-- 右下角装饰：火箭/倍数箭头 + 靶心 -->
+  <g opacity="0.22" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 上升箭头组 -->
+    <g stroke="#F59E0B" stroke-width="2.4">
+      <path d="M498 258 L498 196"/>
+      <path d="M486 208 L498 194 L510 208"/>
+      <path d="M530 258 L530 216"/>
+      <path d="M520 226 L530 214 L540 226"/>
+    </g>
+    <!-- 靶心圆环 -->
+    <g stroke="#D6D3D1" stroke-width="2.2">
+      <circle cx="592" cy="230" r="30"/>
+      <circle cx="592" cy="230" r="18"/>
+      <circle cx="592" cy="230" r="7" fill="#D6D3D1" stroke="none"/>
+    </g>
+    <!-- 斜向箭矢 -->
+    <g stroke="#EA580C" stroke-width="2.4">
+      <path d="M550 268 L582 236"/>
+      <path d="M566 236 L584 234 L582 252"/>
+    </g>
+  </g>
+
+  <!-- 底部色条 -->
+  <rect x="0" y="293" width="660" height="7" fill="url(#barGrad)"/>
+</svg>
