@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+  <defs>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  
+  <text x="330" y="36" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">定价权的转移</text>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="68" width="240" height="128" rx="12" fill="#FFFFFF" />
+  </g>
+  <rect x="32" y="68" width="240" height="6" rx="3" fill="#2563EB" />
+  <text x="152" y="104" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2563EB">过去：翻译就是壁垒</text>
+  <text x="152" y="132" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#374151">业务逻辑模型 → 语法合法代码</text>
+  <text x="152" y="154" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#374151">只有你能翻译 = 供给稀缺</text>
+  <text x="152" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#EA580C">壁垒 → 价格</text>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="300" y="88" width="120" height="88" rx="12" fill="#FFFFFF" />
+  </g>
+  <text x="360" y="122" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#9333EA">Agent</text>
+  <text x="360" y="146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6B7280">抹平翻译关</text>
+
+  
+  <line x1="272" y1="132" x2="298" y2="132" stroke="#9CA3AF" stroke-width="1.6" stroke-dasharray="5 5" />
+  <polygon points="298,126 310,132 298,138" fill="#9CA3AF" />
+
+  
+  <line x1="420" y1="132" x2="446" y2="132" stroke="#9CA3AF" stroke-width="1.6" stroke-dasharray="5 5" />
+  <polygon points="446,126 458,132 446,138" fill="#9CA3AF" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="464" y="68" width="164" height="128" rx="12" fill="#FFFFFF" />
+  </g>
+  <rect x="464" y="68" width="164" height="6" rx="3" fill="#16A34A" />
+  <text x="546" y="104" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#16A34A">现在：转移中</text>
+  <text x="546" y="134" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#374151">谁能把想法→代码</text>
+  <text x="546" y="154" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#9CA3AF">付费日渐减少</text>
+  <text x="546" y="178" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#374151">写得对不对、值不值</text>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="242" width="250" height="64" rx="12" fill="#FFFFFF" />
+  </g>
+  <text x="185" y="268" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#9CA3AF">越来越少人付费</text>
+  <text x="185" y="292" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#6B7280">「能把想法写成代码」</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="350" y="242" width="250" height="64" rx="12" fill="#FFFFFF" />
+  </g>
+  <text x="475" y="268" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#16A34A">不会减少</text>
+  <text x="475" y="292" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#6B7280">「写得对不对、值不值得」</text>
+
+  
+  <line x1="500" y1="196" x2="500" y2="220" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="500" y1="220" x2="185" y2="220" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="185" y1="220" x2="185" y2="240" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <polygon points="179,240 185,250 191,240" fill="#D1D5DB" />
+
+  
+  <line x1="560" y1="196" x2="560" y2="228" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="560" y1="228" x2="475" y2="228" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="475" y1="228" x2="475" y2="240" stroke="#D1D5DB" stroke-width="1.4" stroke-dasharray="4 4" />
+  <polygon points="469,240 475,250 481,240" fill="#D1D5DB" />
+
+  
+  <text x="330" y="352" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#6B7280">定价权在转移 · 转去哪取决于你把时间花在哪</text>
+</svg>
