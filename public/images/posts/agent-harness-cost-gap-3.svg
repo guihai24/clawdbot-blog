@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+<rect x="0" y="0" width="660" height="400" rx="12" fill="#FAFAFA" />
+<text x="30" y="38" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#1F2937">同一模型换个壳，账单为什么翻几倍？</text>
+
+<rect x="30" y="58" width="290" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<rect x="30" y="58" width="6" height="66" rx="3" fill="#2563EB" />
+<circle cx="58" cy="80" r="10" fill="#2563EB" />
+<text x="58" y="84" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#FFFFFF" font-weight="700">1</text>
+<text x="78" y="84" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2937">步数</text>
+<text x="48" y="105" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4B5563">15 步 vs 30 步，每步重发上下文</text>
+<text x="48" y="119" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="10.35" fill="#4B5563">输入 token 近似翻倍，非线性放大</text>
+
+<rect x="340" y="58" width="290" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<rect x="340" y="58" width="6" height="66" rx="3" fill="#EA580C" />
+<circle cx="368" cy="80" r="10" fill="#EA580C" />
+<text x="368" y="84" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#FFFFFF" font-weight="700">2</text>
+<text x="388" y="84" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2937">失败重试</text>
+<text x="358" y="105" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4B5563">便宜但通过率低 → 失败的钱也花了</text>
+<text x="358" y="119" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="10.35" fill="#4B5563">真正解决的事为失败买了单</text>
+
+<rect x="30" y="136" width="290" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<rect x="30" y="136" width="6" height="66" rx="3" fill="#16A34A" />
+<circle cx="58" cy="158" r="10" fill="#16A34A" />
+<text x="58" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#FFFFFF" font-weight="700">3</text>
+<text x="78" y="162" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2937">缓存命中率</text>
+<text x="48" y="183" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4B5563">86% vs 97%，单价完全不同</text>
+<text x="48" y="197" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="10.35" fill="#D97706" font-weight="700">上下文越长，差别越致命</text>
+
+<rect x="340" y="136" width="290" height="66" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<rect x="340" y="136" width="6" height="66" rx="3" fill="#9333EA" />
+<circle cx="368" cy="158" r="10" fill="#9333EA" />
+<text x="368" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#FFFFFF" font-weight="700">4</text>
+<text x="388" y="162" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2937">模型配对</text>
+<text x="358" y="183" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4B5563">同一 Harness 换模型表现天翻地覆</text>
+<text x="358" y="197" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="10.35" fill="#4B5563">没有“万能最省”的壳</text>
+
+<line x1="175" y1="124" x2="175" y2="132" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4" />
+<line x1="485" y1="124" x2="485" y2="132" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4" />
+<line x1="320" y1="91" x2="336" y2="91" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4" />
+<line x1="320" y1="169" x2="336" y2="169" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+<rect x="30" y="228" width="600" height="142" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="50" y="258" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2937">成本差异的归因：模型仍是最重要一环</text>
+<rect x="50" y="272" width="360" height="26" rx="13" fill="#2563EB" />
+<rect x="410" y="272" width="200" height="26" rx="13" fill="#E5E7EB" />
+<text x="230" y="290" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">模型解释 92.8%</text>
+<text x="510" y="290" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#4B5563">其余 7.2%</text>
+<text x="50" y="326" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#4B5563">结论：先定模型，再挑适配的 Harness，别倒过来。</text>
+<text x="50" y="348" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#6B7280">同样任务 × 不同壳 × 不同模型 → 账单可以相差数倍</text>
+</svg>
