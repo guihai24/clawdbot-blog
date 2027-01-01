@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="-apple-system, 'Segoe UI', sans-serif">
+  <rect width="660" height="400" rx="12" fill="#FAFAFA" />
+
+  <text x="330" y="40" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2937">验证循环为什么原地打转</text>
+
+  
+  <text x="120" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#EA580C">缺少改进</text>
+  <rect x="30" y="92" width="180" height="54" rx="10" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5" filter="url(#s)" />
+  <text x="120" y="116" text-anchor="middle" font-size="13" fill="#374151">Agent 写代码 + 写测试</text>
+  <text x="120" y="135" text-anchor="middle" font-size="12" fill="#9CA3AF">同一套思路 → 同一个盲区</text>
+
+  <rect x="30" y="170" width="180" height="54" rx="10" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5" filter="url(#s)" />
+  <text x="120" y="194" text-anchor="middle" font-size="13" fill="#374151">Agent 跑自己的测试</text>
+  <text x="120" y="213" text-anchor="middle" font-size="12" fill="#9CA3AF">「全部通过。」</text>
+
+  <rect x="30" y="248" width="180" height="54" rx="10" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5" filter="url(#s)" />
+  <text x="120" y="272" text-anchor="middle" font-size="13" fill="#374151">人类点开看一眼</text>
+  <text x="120" y="291" text-anchor="middle" font-size="12" fill="#9CA3AF">唯一真正的把关人</text>
+
+  <path d="M120 146 V166" stroke="#EA580C" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a2)" />
+  <path d="M120 224 V244" stroke="#EA580C" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a2)" />
+
+  
+  <path d="M210 275 H258 V260 H258" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5 4" />
+  <path d="M240 275 V119 H246" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a3)" />
+  <text x="252" y="200" text-anchor="middle" font-size="12" fill="#D97706" transform="rotate(90 252 200)">只修 bug，不改机制</text>
+
+  
+  <text x="490" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#16A34A">加入改进</text>
+  <rect x="380" y="92" width="220" height="54" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5" filter="url(#s)" />
+  <text x="490" y="116" text-anchor="middle" font-size="13" fill="#374151">Bug 溜过去了</text>
+  <text x="490" y="135" text-anchor="middle" font-size="12" fill="#9CA3AF">记录漏检的真实原因</text>
+
+  <rect x="380" y="170" width="220" height="54" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5" filter="url(#s)" />
+  <text x="490" y="194" text-anchor="middle" font-size="13" fill="#374151">给验证循环补一条规则</text>
+  <text x="490" y="213" text-anchor="middle" font-size="12" fill="#16A34A">测试/检查标准 +1</text>
+
+  <rect x="380" y="248" width="220" height="54" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5" filter="url(#s)" />
+  <text x="490" y="272" text-anchor="middle" font-size="13" fill="#374151">下一轮不再被同一类问题蒙混</text>
+  <text x="490" y="291" text-anchor="middle" font-size="12" fill="#16A34A">系统变聪明了一点</text>
+
+  <path d="M490 146 V166" stroke="#16A34A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a1)" />
+  <path d="M490 224 V244" stroke="#16A34A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a1)" />
+  <path d="M600 275 H636 V119 H606" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a1)" />
+
+  
+  <rect x="30" y="330" width="570" height="48" rx="10" fill="#FEF3C7" />
+  <text x="315" y="352" text-anchor="middle" font-size="13" fill="#92400E">痛点不在这一条 bug，而在于这条 bug 没有让验证系统变聪明。</text>
+  <text x="315" y="370" text-anchor="middle" font-size="12" fill="#B45309">每次漏检都是一次校准验证循环的机会。</text>
+
+  <defs>
+    <filter id="s" x="-8%" y="-15%" width="116%" height="135%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.07" />
+    </filter>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#16A34A" />
+    </marker>
+    <marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#EA580C" />
+    </marker>
+    <marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#D97706" />
+    </marker>
+  </defs>
+</svg>

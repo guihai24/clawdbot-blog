@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44403C"/>
+      <stop offset="1" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accentH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="660" height="300" fill="url(#bg)"/>
+
+  <g fill="#D6D3D1" opacity="0.06">
+    <circle cx="28" cy="34" r="3"/>
+    <circle cx="96" cy="72" r="2"/>
+    <circle cx="160" cy="26" r="4"/>
+    <circle cx="238" cy="88" r="2.5"/>
+    <circle cx="312" cy="40" r="3"/>
+    <circle cx="388" cy="96" r="2"/>
+    <circle cx="452" cy="30" r="3.5"/>
+    <circle cx="530" cy="78" r="2.5"/>
+    <circle cx="612" cy="44" r="3"/>
+    <circle cx="64" cy="150" r="2.5"/>
+    <circle cx="144" cy="188" r="3"/>
+    <circle cx="220" cy="132" r="2"/>
+    <circle cx="300" cy="176" r="3.5"/>
+    <circle cx="376" cy="140" r="2.5"/>
+    <circle cx="470" cy="164" r="2"/>
+    <circle cx="556" cy="126" r="3"/>
+    <circle cx="634" cy="170" r="2.5"/>
+    <circle cx="40" cy="232" r="3"/>
+    <circle cx="120" cy="268" r="2"/>
+    <circle cx="196" cy="224" r="2.5"/>
+    <circle cx="272" cy="276" r="3"/>
+    <circle cx="356" cy="236" r="2"/>
+    <circle cx="430" cy="282" r="3.5"/>
+    <circle cx="516" cy="240" r="2.5"/>
+    <circle cx="600" cy="272" r="2"/>
+    <rect x="88" y="110" width="3" height="3" transform="rotate(20 88 110)"/>
+    <rect x="248" y="60" width="3" height="3" transform="rotate(35 248 60)"/>
+    <rect x="416" y="54" width="3" height="3" transform="rotate(15 416 54)"/>
+    <rect x="580" y="104" width="3" height="3" transform="rotate(45 580 104)"/>
+    <rect x="164" y="256" width="3" height="3" transform="rotate(25 164 256)"/>
+    <rect x="492" y="200" width="3" height="3" transform="rotate(30 492 200)"/>
+  </g>
+
+  <rect x="50" y="24" width="4.5" height="252" rx="2.25" fill="url(#accent)"/>
+
+  <text font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">
+    <tspan x="70" y="78">编码 Agent 总交废稿？</tspan>
+    <tspan x="70" y="106">一个追问让它自己长记性</tspan>
+  </text>
+
+  <text x="70" y="134" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" fill="#A8A29E">把验证循环的漏洞，变成可复利的规则</text>
+
+  <g>
+    <rect x="70" y="242" width="96" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="118" y="259" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">验证循环</text>
+  </g>
+  <g>
+    <rect x="176" y="242" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="219" y="259" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">属性测试</text>
+  </g>
+  <g>
+    <rect x="272" y="242" width="86" height="24" rx="12" fill="#57534E" opacity="0.4"/>
+    <text x="315" y="259" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#D6D3D1">追问清单</text>
+  </g>
+
+  <g opacity="0.22" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M528 196 a16 16 0 1 0 14 22"/>
+    <path d="M540 186 l4 12 l-12 3"/>
+    <rect x="576" y="232" width="52" height="34" rx="5"/>
+    <path d="M586 244 l5 5 l9 -9" stroke-width="2.4"/>
+    <path d="M586 258 h34" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <rect x="0" y="293" width="660" height="7" fill="url(#accentH)"/>
+</svg>
